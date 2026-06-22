@@ -1,0 +1,10 @@
+akshare
+baostock
+matplotlib
+numpy
+opencv-python
+pandas
+statsmodels
+torch
+tqdm
+
