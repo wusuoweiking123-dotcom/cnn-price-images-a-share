@@ -1,0 +1,51 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Raw and processed market data
+data/
+2014-2025data_baostock_with_cap/
+2014-2025data_baostock_with_cap_good/
+US_Stocks_Individual_CSV/
+Standardized_US_Share_Data/
+a_share_stock_list.csv
+
+# Generated image tensors
+stock_images/
+us_stock_images/
+transfer_stock_images/
+us_transfer_stock_images/
+*.npy
+*.npz
+
+# Models and checkpoints
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+
+# Predictions, reports, and plots
+results/
+figures/
+outputs/
+*.xlsx
+*.xls
+cnn_*_predictions*.csv
+*backtest*.csv
+*IC*.csv
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Logs and notebook checkpoints
+*.log
+.ipynb_checkpoints/
+
